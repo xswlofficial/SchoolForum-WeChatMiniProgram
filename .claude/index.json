@@ -1,0 +1,143 @@
+{
+  "timestamp": "2026-01-13T14:30:46.000Z",
+  "root_path": "D:\\xcxproject\\xcxProject",
+  "modules": [
+    {
+      "name": "pages",
+      "path": "xcxuniapp/app/pages",
+      "type": "module",
+      "entry_points": [
+        "login.vue",
+        "register/register.vue",
+        "index/index.vue",
+        "my/my.vue",
+        "article/publish.vue"
+      ],
+      "interfaces": [
+        "pages.json"
+      ],
+      "tests": [],
+      "important_paths": [
+        "pages/login.vue",
+        "pages/register/register.vue"
+      ]
+    },
+    {
+      "name": "api",
+      "path": "xcxuniapp/app/api",
+      "type": "module",
+      "entry_points": [
+        "user.js",
+        "article.js",
+        "base.js",
+        "file.js"
+      ],
+      "interfaces": [],
+      "tests": [],
+      "important_paths": [
+        "api/user.js",
+        "api/article.js"
+      ]
+    },
+    {
+      "name": "utils",
+      "path": "xcxuniapp/app/utils",
+      "type": "module",
+      "entry_points": [
+        "request.js",
+        "storage.js",
+        "interceptor.js"
+      ],
+      "interfaces": [],
+      "tests": [],
+      "important_paths": [
+        "utils/request.js",
+        "utils/storage.js"
+      ]
+    },
+    {
+      "name": "stores",
+      "path": "xcxuniapp/app/stores",
+      "type": "module",
+      "entry_points": [
+        "user.js"
+      ],
+      "interfaces": [],
+      "tests": [],
+      "important_paths": [
+        "stores/user.js"
+      ]
+    },
+    {
+      "name": "config",
+      "path": "xcxuniapp/app/config",
+      "type": "module",
+      "entry_points": [
+        "config.js"
+      ],
+      "interfaces": [],
+      "tests": [],
+      "important_paths": [
+        "config/config.js"
+      ]
+    }
+  ],
+  "coverage": {
+    "total_files": 50,
+    "scanned_files": 50,
+    "percentage": 100,
+    "breakdown": {
+      "pages": {
+        "total": 10,
+        "scanned": 10,
+        "percentage": 100
+      },
+      "api": {
+        "total": 4,
+        "scanned": 4,
+        "percentage": 100
+      },
+      "utils": {
+        "total": 3,
+        "scanned": 3,
+        "percentage": 100
+      },
+      "stores": {
+        "total": 1,
+        "scanned": 1,
+        "percentage": 100
+      },
+      "config": {
+        "total": 1,
+        "scanned": 1,
+        "percentage": 100
+      }
+    }
+  },
+  "ignored": {
+    "patterns": [
+      "node_modules/**",
+      ".git/**",
+      ".github/**",
+      "dist/**",
+      "build/**",
+      ".next/**",
+      "__pycache__/**",
+      "*.lock",
+      "*.log",
+      "*.bin",
+      "*.pdf",
+      "*.png",
+      "*.jpg",
+      "*.jpeg",
+      "*.gif",
+      "*.mp4",
+      "*.zip",
+      "*.tar",
+      "*.gz",
+      "unpackage/**"
+    ],
+    "count": 200
+  },
+  "truncated": false
+}

@@ -1,0 +1,7 @@
+/* 水平间距 */
+/* 水平间距 */
+.username {
+  border-bottom: 1px solid #55aa7f;
+  padding: 10px;
+  font-size: 16px;
+}

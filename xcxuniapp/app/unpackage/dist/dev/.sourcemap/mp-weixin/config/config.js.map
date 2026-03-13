@@ -1,0 +1,1 @@
+{"version":3,"file":"config.js","sources":["config/config.js"],"sourcesContent":["const config = {\r\n\tapiBaseUrl: \"http://36.151.148.100:9999\"\r\n}\r\n\r\nexport default config;"],"names":[],"mappings":";AAAK,MAAC,SAAS;AAAA,EACd,YAAY;AACb;;"}

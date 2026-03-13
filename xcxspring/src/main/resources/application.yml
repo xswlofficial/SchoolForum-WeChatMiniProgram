@@ -1,0 +1,47 @@
+server:
+  port: 9999
+
+spring:
+  datasource:
+    username: root
+    password: 123456
+    url: jdbc:mysql://您mysql的ip地址:3306/xcx?useUnicode=true&characterEncoding=utf-8&serverTimezone=GMT%2B8
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+  data:
+    redis:
+      port: 6379
+      host: 您redis的ip地址
+
+logging:
+  level:
+    com.xcx: debug
+
+my:
+  aliyun:
+    accessKeyId: 您的AccessKeyID
+    accessKeySecret: 您的AccessKeySecret
+    signName: 阿里云短信测试
+    templateCode: SMS_154950909
+  minio:
+    endpoint: 您minio的ip地址  # ip地址
+    port: 9000                # 端口号
+    accessKey: minioadmin     # 账号
+    secretKey: minioadmin     # 密码
+    secure: false             # true代表用的是https，false则用的是http，默认值是true
+    bucketName: "xcx"         # 桶的名字
+    expiry: 8                 # 文件url访问有效期，单位小时
+  jwt:
+    expire: 60
+    secret: 12345678901234567890123456789012
+  weixin:
+    appid: 您的微信appid
+    secret: 您的微信appid对应的secret
+
+mybatis-plus:
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0

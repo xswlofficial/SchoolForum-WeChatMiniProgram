@@ -1,0 +1,1 @@
+<view class="update-view"><view class="form-item"><text class="form-label">性别</text><view class="form-content"><uni-data-checkbox wx:if="{{b}}" u-i="f7a601a0-0" bind:__l="__l" bindupdateModelValue="{{a}}" u-p="{{b}}"/></view></view><button bindtap="{{c}}" type="primary" class="round-button">保 存</button></view>

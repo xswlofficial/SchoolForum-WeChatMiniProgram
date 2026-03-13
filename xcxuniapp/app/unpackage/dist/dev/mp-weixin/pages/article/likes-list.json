@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "赞过",
+  "usingComponents": {
+    "m-card": "../../components/global/m-card"
+  }
+}

@@ -1,0 +1,1 @@
+<view class="update-view"><view class="form-item"><text class="form-label">学院</text><view class="form-content"><uni-data-select wx:if="{{b}}" u-i="2ba5db9a-0" bind:__l="__l" bindupdateModelValue="{{a}}" u-p="{{b}}"/></view></view><button bindtap="{{c}}" type="primary" class="round-button">保 存</button></view>

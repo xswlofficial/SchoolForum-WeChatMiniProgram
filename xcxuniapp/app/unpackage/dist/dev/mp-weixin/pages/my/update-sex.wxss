@@ -1,0 +1,27 @@
+/* 水平间距 */
+/* 水平间距 */
+.update-view {
+  padding: 50px 20px 0;
+}
+.form-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.form-item .form-label {
+  width: 85px;
+  font-size: 16px;
+  color: #333;
+}
+.form-item .form-content {
+  flex: 1;
+}
+.form-item .form-content .uni-data-checkbox {
+  margin: 0;
+}
+.form-item .form-content .uni-data-checkbox .uni-data-checkbox__icon {
+  margin-right: 5px;
+}
+.form-item .form-content .uni-data-checkbox .uni-data-checkbox__text {
+  margin-right: 20px;
+}

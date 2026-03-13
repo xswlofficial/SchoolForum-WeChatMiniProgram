@@ -1,0 +1,1 @@
+<view style="padding:50px 20px 0"><view class="avatar-container"><button open-type="chooseAvatar" bindchooseavatar="{{b}}" type="default" class="avatar-button"><image src="{{a}}" style="width:120px;height:120px;border-radius:60px" mode="aspectFill"></image></button><text class="avatar-tip">点击更换头像</text></view></view>

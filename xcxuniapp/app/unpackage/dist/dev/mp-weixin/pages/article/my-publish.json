@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "我的分享",
+  "usingComponents": {
+    "m-card": "../../components/global/m-card"
+  }
+}

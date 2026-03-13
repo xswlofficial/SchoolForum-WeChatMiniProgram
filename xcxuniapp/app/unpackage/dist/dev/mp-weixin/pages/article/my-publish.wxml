@@ -1,0 +1,1 @@
+<view><m-card wx:for="{{a}}" wx:for-item="item" wx:key="c" bindlongpress="{{item.a}}" bindtap="{{item.b}}" u-i="{{item.d}}" bind:__l="__l" u-p="{{item.e}}"></m-card></view>
